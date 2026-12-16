@@ -63,7 +63,7 @@
   "workImageAlt": "Sản phẩm {{number}} tại {{company}}",
   "items": {
     "fullbridge": {
-      "year": "2025 — HIỆN TẠI",
+      "year": "08/2026 — HIỆN TẠI",
       "role": "DPP DESIGNER",
       "description": "Phụ trách chuẩn bị và chỉnh sửa file thiết kế DPP, đảm bảo các file đáp ứng yêu cầu kỹ thuật trước khi đưa vào sản xuất.",
       "responsibilities": [
@@ -223,7 +223,7 @@
   "projects": {
     "myWallpaper": {
       "title": "Website MyWallpaper",
-      "description": "Website hình nền anime được xây dựng bằng ReactJS, hỗ trợ lọc theo danh mục, tìm kiếm, xem chi tiết hình ảnh và sử dụng các component tái sử dụng với giao diện tối hiện đại."
+      "description": "Website hình nền anime được xây dựng bằng ReactJS, hỗ trợ lọc theo danh mục, tìm kiếm, xem chi tiết hình ảnh, hiển thị và tối ưu hình ảnh qua Cloudinary, cùng các component tái sử dụng với giao diện tối hiện đại."    
     },
     "weatherChill": {
       "title": "Website WeatherChill",

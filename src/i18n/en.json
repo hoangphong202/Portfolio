@@ -64,7 +64,7 @@
   "workImageAlt": "{{company}} work sample {{number}}",
   "items": {
     "fullbridge": {
-      "year": "2025 — PRESENT",
+      "year": "08/2026 — PRESENT",
       "role": "DPP DESIGNER",
       "description": "Prepare and refine DPP design files, making sure they meet technical requirements before production.",
       "responsibilities": [
@@ -76,7 +76,7 @@
       ]
     },
     "ohstem": {
-      "year": "AUG 2024 — OCT 2024",
+      "year": "08/2024 — 10/2024",
       "role": "FRONT-END DEVELOPER INTERN",
       "project": "Competition Management Website",
       "description": "Helped develop website interfaces, improve user experience and fix UI issues during development.",
@@ -89,7 +89,7 @@
       ]
     },
     "urban": {
-      "year": "APR 2024 — JUL 2024",
+      "year": "04/2024 — 07/2024",
       "role": "FRONT-END / BACK-END DEVELOPER INTERN",
       "project": "Personnel Management Website",
       "description": "Contributed to a personnel management website, mainly working on the front end while supporting back-end development.",
@@ -221,7 +221,7 @@
   "projects": {
     "myWallpaper": {
       "title": "MyWallpaper Website",
-      "description": "A responsive anime wallpaper website built with ReactJS, featuring category filters, search, artwork detail pages, reusable components, and a modern dark-themed interface."
+      "description_en": "An anime wallpaper website built with ReactJS, featuring category filtering, search, image detail view, Cloudinary image delivery and optimization, and reusable components with a modern dark UI."    
     },
     "weatherChill": {
       "title": "WeatherChill Website",
